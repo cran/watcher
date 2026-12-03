@@ -1,7 +1,7 @@
-cb9e78e07d963ef507b47487481d84f6 *DESCRIPTION
+9bf7b15fc015f68bfc92c9636a2220cf *DESCRIPTION
 7b5a20f19c4885c3e5d408c067238aeb *LICENSE
 a03fefded7db4ea1ad78c0437dc6a62c *NAMESPACE
-c46c00bd63faf5bf4932ab92406a87fd *NEWS.md
+e5b83c16f5df9cb81cc7ad2287934162 *NEWS.md
 99af7c5e7709729937120f10e7fb6f07 *R/watch.R
 f4d361dd827a8978d5c2ae59bce7ad14 *R/watcher-package.R
 375bc1294ac588e1346014405a612443 *README.md
@@ -9,7 +9,7 @@ f4d361dd827a8978d5c2ae59bce7ad14 *R/watcher-package.R
 643a0a46f7fc7fd91ea0cc4e87f05329 *cleanup.win
 4d53e38931e76ee71d48a187127614de *configure
 208cfbcb8965b4f3608312fb94c55672 *configure.ucrt
-92b3a665be8090cd6189e1857d7baa25 *man/watcher-package.Rd
+161a247ffcbfa1da42c7b8e2b9a90235 *man/watcher-package.Rd
 491278d3fe402790f49adce2f873bfd5 *man/watcher.Rd
 1d8be9442da8e6c67122d749daef5cc2 *src/LICENSE.note
 2917752366ae8b0f73bfe5d371f1390b *src/Makevars.in
@@ -31,7 +31,7 @@ d4b81411b1e449066dad22cd5052f26e *src/fswatch/libfswatch/src/libfswatch/c++/filt
 9a29aa36aa48634b2c0f9e203a51145a *src/fswatch/libfswatch/src/libfswatch/c++/fsevents_monitor.hpp
 d5d711657407b611a99b996cd95349ca *src/fswatch/libfswatch/src/libfswatch/c++/inotify_monitor.cpp
 c34448f10bee10b5bba39df9a2482e04 *src/fswatch/libfswatch/src/libfswatch/c++/inotify_monitor.hpp
-2f53afa4789086ca80b5af9ec70e16a9 *src/fswatch/libfswatch/src/libfswatch/c++/kqueue_monitor.cpp
+aa1f686fb1f43b5b24c70b098c5f7b75 *src/fswatch/libfswatch/src/libfswatch/c++/kqueue_monitor.cpp
 284f35a1d1bb15346959050dde4fad91 *src/fswatch/libfswatch/src/libfswatch/c++/kqueue_monitor.hpp
 6fb567923e3246546a59505a897fb40b *src/fswatch/libfswatch/src/libfswatch/c++/libfswatch_exception.cpp
 47f4fc1ff1ec01dfb1eec382af7e99aa *src/fswatch/libfswatch/src/libfswatch/c++/libfswatch_exception.hpp
@@ -78,7 +78,8 @@ f102bf5f2d7b820931de8505f1f3740b *src/link.cpp
 22461556c1aba195915273839794842b *src/watcher.h
 f393b680945364673838b9166cc0ad63 *tests/testthat.R
 6eeab9041b4c5084c6417456e3307cb3 *tests/testthat/_snaps/watch.md
-fee6dc206e6b3082260b831d8dc326ef *tests/testthat/test-watch.R
+fade19725b961a9cc487200a2dd4e09f *tests/testthat/helper-events.R
+59d792d34712762598f135ddd3bc1b69 *tests/testthat/test-watch.R
 f8d8cc6191b36e61d3f99206334e74a3 *tools/fsw_objects_posix.list
-d26e8583331e42b9343098890bd68790 *tools/patch_libfswatch.sh
+43453aef6b1d549ad8041aeb0c5c1b53 *tools/patch_libfswatch.sh
 88ba2ad6a04d3ae6c2b7a46f909dfeb4 *tools/update_libfswatch.sh
